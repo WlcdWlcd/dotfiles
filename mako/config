@@ -1,0 +1,24 @@
+#|||||||||||||||||||||||||||||||||||||||||
+#||| THIS FILE CREATED BY genconfig.sh |||
+#|||      don\'t edit it manually      |||
+#|||||||||||||||||||||||||||||||||||||||||
+
+
+background-color=#ffffffc0
+border-color=#864fe2c0
+text-color=#6244a4c0
+progress-color=#9c8ebbc0
+
+border-size=2
+border-radius=5
+padding=7
+ignore-timeout=0
+default-timeout=5000
+
+[urgency=high]
+border-color=#f90011c0
+background-color=#ffffffc0
+text-color=#cf000ac0
+default-timeout=0
+
+

@@ -1,0 +1,47 @@
+[config]
+
+[templates.hyprland]
+input_path = '~/.config/matugen/templates/hypr-colors.conf'
+output_path = '~/.config/hypr/colors.conf'
+post_hook = 'hyprctl reload'
+
+[templates.waybar]
+input_path = '~/.config/matugen/templates/colors.css'
+output_path = '~/.config/waybar/waybar-colors.css'
+post_hook = 'pkill -SIGUSR2 waybar'
+
+[templates.pywalfox]
+input_path = '~/.config/matugen/templates/pywal-colors.json'
+output_path = '~/.cache/wal/colors.json'
+post_hook = 'pywalfox update'
+
+[templates.wofi]
+input_path = '~/.config/matugen/templates/colors.css'
+output_path = '~/.config/wofi/colors.css'
+
+[templates.mako]
+input_path = '~/.config/matugen/templates/mako-colors.sh'
+output_path = '~/.config/mako/colors.sh'
+post_hook = "~/.config/mako/genconfig.sh"
+
+[templates.gtk3]
+input_path = '~/.config/matugen/templates/colors.css'
+output_path = '~/.config/gtk-3.0/colors.css'
+
+
+[templates.gtk4]
+input_path = '~/.config/matugen/templates/colors.css'
+output_path = '~/.config/gtk-4.0/colors.css'
+
+
+
+
+
+
+
+
+#[templates.mako]
+#input_path = '~/.config/matugen/templates/mako-colors.sh'
+#output_path = '~/.config/mako/colors.sh'
+
+

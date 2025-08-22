@@ -1,0 +1,41 @@
+[Unit]
+    Description=Dunst notification daemon
+
+[Service]
+    ExecStart=/usr/bin/dunst
+    Restart=always
+
+[Install] 
+    WantedBy=default.target
+
+[global]
+    monitor = 0
+    follow = keyboard
+    width = (300,300)
+    height = (10,100)
+    offset = (30,30)
+    origin = "top-right"
+    transparency = 20
+    frame_color = "#5f00ff5f"
+    separator_color = "frame"
+    corner_radius = 15
+
+[Telegram]
+    appname = "Telegram Desktop"
+    background = "#ffffff"
+
+[some]
+    appname = "some"
+    background = "#ffffff"
+
+[urgency_low]
+    background = "#7f00af5f"
+    foreground = "#ffffff"
+    timeout = 2
+
+[urgency_normal]
+    background = "#7f00afaf"
+    foreground = "#ffffff"
+    timeout = 5
+
+
