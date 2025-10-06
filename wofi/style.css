@@ -11,14 +11,14 @@ window {
   padding: 10px;
   border: 0.16em solid @primary;
   border-radius: 1.0em;
-  background-color: #00000000;
+  #background-color: #00000000;
 }
 
 #outer-box {
   margin: 5px;
   padding: 10px;
   border: none;
-  color:@on_background;
+  #color:@on_background;
   background-color: @blur_background;
 }
 
@@ -27,8 +27,8 @@ window {
   margin-bottom:10px;
   border: none;
   border-radius: 0.5em;
-  color: @on_primary;
-  background-color: @primary;
+  #color: @on_primary;
+  #background-color: @primary;
   animation: fadeIn 0.5s ease-in-out both;
 }
 #text {
@@ -39,8 +39,8 @@ window {
 #entry:selected {
   border: 0.11em solid @outline;
   border-radius: 0.5em;
-  background-color: @tertiary;
+  #background-color: @tertiary;
 }
 #entry:selected #text {
-  color: @on_tertiary;
+  #color: @on_tertiary;
 }

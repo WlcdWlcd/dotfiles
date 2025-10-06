@@ -33,4 +33,24 @@
       </metadata>
     </info>
   </bookmark>
+  <bookmark href="sftp://192.168.0.104/" added="2025-09-16T09:19:39.316702Z" modified="2025-09-16T09:19:39.316705Z" visited="2025-09-16T09:19:39.316703Z">
+    <title>/ on 192.168.0.104</title>
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <bookmark:applications>
+          <bookmark:application name="org.gnome.Nautilus" exec="&apos;org.gnome.Nautilus %u&apos;" modified="2025-09-16T09:19:39.316704Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="sftp://homeserver/" added="2025-09-23T18:06:55.364710Z" modified="2025-09-23T18:06:55.364716Z" visited="2025-09-23T18:06:55.364712Z">
+    <title>/ on homeserver</title>
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <bookmark:applications>
+          <bookmark:application name="org.gnome.Nautilus" exec="&apos;org.gnome.Nautilus %u&apos;" modified="2025-09-23T18:06:55.364713Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
 </xbel>
